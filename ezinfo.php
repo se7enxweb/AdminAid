@@ -2,7 +2,7 @@
 //
 // ## BEGIN COPYRIGHT, LICENSE AND WARRANTY NOTICE ##
 // SOFTWARE NAME: Admin Aid
-// COPYRIGHT NOTICE: Copyright (C) 2010 - 2012 A.Bakkeboe; Copyright (C) 2024 - 2026 7x
+// COPYRIGHT NOTICE: Copyright (C) 2010 - 2012 A.Bakkeboe; Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
 // SOFTWARE LICENSE: GNU General Public License v2.0
 // NOTICE: >
 //   This program is free software; you can redistribute it and/or
@@ -29,7 +29,7 @@ class adminaidInfo
     {
         return array( 'Name' => 'Admin Aid',
                       'Version' => "1.1.5",
-                      'Copyright' => 'Copyright (C) 2010 - 2012 A.Bakkeboe, Copyright (C) 2024 - 2026 7x',
+                      'Copyright' => 'Copyright (C) 2010 - 2012 A.Bakkeboe, Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.',
                       'License' => 'GNU General Public License v2.0',
                       'Info_url' => 'https://github.com/se7enxweb/AdminAid'
                      );
