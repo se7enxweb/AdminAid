@@ -2,6 +2,10 @@
 
 All notable changes to AdminAid. Versions follow the release tags on GitHub.
 
+## 1.1.6 - 2026-10-29
+
+- Updated: One copyright notice, Exponential Foundation and 7x.
+
 ## 1.1.5 - 2026-10-21
 
 - Updated: the AdminAid tab names the `question-circle` icon (`Icon=question-circle` in `[Topmenu_aid]` of
