@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/adminaid",
     "description": "AdminAid for Exponential: an admin tab with a database search by ID or text, detailed content object views, lists of all objects of a class, class translation in every language on one page, and switching to another user without a password for debugging",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "Exponential", "Exponential 6", "legacy extension", "administration", "debugging", "user switch", "class translation", "database search" ],
     "homepage": "https://github.com/se7enxweb/AdminAid",
     "license": "GPL-2.0-only",
@@ -16,9 +16,10 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "adminaid",
         "ezpublish-legacy-extension-name": "adminaid",
         "installer-name": "adminaid"
     }
