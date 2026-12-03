@@ -273,3 +273,5 @@ the toolbox above. Brookins Consulting reorganized its documentation and updated
 2012; it was tested on eZ Publish 4.1 to 4.3 and Community Build 2012.02, the system that later continued as
 Exponential. 7x (<https://se7enx.com>) has maintained it for Exponential 6.x and PHP 8 since 2024. See
 [CHANGELOG.md](CHANGELOG.md) for the changes per release.
+
+**Official status:** Officially Approved for Exponential 6.

@@ -28,7 +28,8 @@ class adminaidInfo
     static function info()
     {
         return array( 'Name' => 'Admin Aid',
-                      'Version' => "1.1.7",
+                      'Version' => "1.1.8",
+                      'Official status' => "Approved",
                       'Copyright' => 'Copyright (C) 2010 - 2012 A.Bakkeboe, Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.',
                       'License' => 'GNU General Public License v2.0',
                       'Info_url' => 'https://github.com/se7enxweb/AdminAid'
